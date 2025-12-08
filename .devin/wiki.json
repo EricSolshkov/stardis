@@ -1,0 +1,302 @@
+{
+  "repo_notes": [
+    {
+      "content": "The wiki for this repository should be generated in simplified chinese. 应当使用简体中文生成该仓库的wiki。"
+    }
+  ],
+  "pages": [
+    {
+      "title": "STARDIS Overview",
+      "purpose": "Introduction to STARDIS as a Monte Carlo thermal simulation system, its purpose, key features, and high-level architecture",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "System Architecture",
+      "purpose": "Overview of STARDIS's layered architecture, major subsystems, and how they interact",
+      "parent": "STARDIS Overview",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Key Concepts",
+      "purpose": "Fundamental concepts: Monte Carlo methods, Green's functions, descriptions, media, interfaces",
+      "parent": "STARDIS Overview",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Getting Started",
+      "purpose": "Installation, building from source, and running your first simulation",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Building and Installation",
+      "purpose": "Detailed instructions for building STARDIS, dependencies, and installation",
+      "parent": "Getting Started",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Command-Line Interface",
+      "purpose": "Complete reference for command-line arguments, modes, and options",
+      "parent": "Getting Started",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Input System",
+      "purpose": "How STARDIS reads and processes input files, model definitions, and geometry",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Input File Format Reference",
+      "purpose": "Complete reference for stardis-input format syntax, keywords, and structure",
+      "parent": "Input System",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Model Parsing System",
+      "purpose": "Internal architecture of the parsing system: how model files are read, validated, and converted to internal structures",
+      "parent": "Input System",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Geometry and STL Files",
+      "purpose": "How STL geometry files are loaded, processed, and integrated into the simulation",
+      "parent": "Input System",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Application Core",
+      "purpose": "Core application lifecycle, state management, and initialization/cleanup",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Application Lifecycle",
+      "purpose": "Detailed walkthrough of initialization, execution phases, and resource cleanup",
+      "parent": "Application Core",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "State Management and Data Structures",
+      "purpose": "The stardis structure, description registry, media arrays, and core data organization",
+      "parent": "Application Core",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Geometry Validation",
+      "purpose": "Property validation system, conflict detection, and enclosure analysis",
+      "parent": "Application Core",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Materials and Boundaries",
+      "purpose": "Defining materials, boundary conditions, and connections between regions",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Solid Materials",
+      "purpose": "Defining solid materials with thermal conductivity, heat capacity, and other properties",
+      "parent": "Materials and Boundaries",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Fluid Materials",
+      "purpose": "Defining fluid materials and their thermal properties",
+      "parent": "Materials and Boundaries",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Boundary Conditions",
+      "purpose": "Types of boundary conditions: Dirichlet (T), Neumann (F), Robin (H), and combined (HF)",
+      "parent": "Materials and Boundaries",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Connections and Interfaces",
+      "purpose": "Solid-fluid and solid-solid connections, interface creation, and thermal contact resistance",
+      "parent": "Materials and Boundaries",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "External Sources and Radiative Environment",
+      "purpose": "Defining external energy sources and radiative temperature environment",
+      "parent": "Materials and Boundaries",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Computation System",
+      "purpose": "Overview of computation modes, solver integration, and Monte Carlo execution",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Computation Modes",
+      "purpose": "Detailed reference for all computation modes: probe, medium, boundary, map, camera",
+      "parent": "Computation System",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Probe Computations",
+      "purpose": "Point-based thermal queries in volumes and on boundaries",
+      "parent": "Computation System",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Camera and Infrared Rendering",
+      "purpose": "Image-based thermal rendering, camera setup, and auto look-at",
+      "parent": "Computation System",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Green's Functions and Propagators",
+      "purpose": "Computing Green's functions for heat transfer analysis and unsteady problems",
+      "parent": "Computation System",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Monte Carlo Sampling and Algorithms",
+      "purpose": "Conductive path sampling algorithms: sphere delta and Walk on Sphere (WoS)",
+      "parent": "Computation System",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Programmable Properties System",
+      "purpose": "Extending STARDIS with user-defined dynamic properties via shared libraries",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Programmable Properties API",
+      "purpose": "Complete API reference for stardis-prog-properties.h, function signatures, and data structures",
+      "parent": "Programmable Properties System",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Writing Custom Property Functions",
+      "purpose": "Guide to implementing user-defined property libraries with examples",
+      "parent": "Programmable Properties System",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Dynamic Library Loading",
+      "purpose": "How STARDIS loads and integrates user shared libraries at runtime",
+      "parent": "Programmable Properties System",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    }
+  ]
+}
